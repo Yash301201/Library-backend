@@ -1,0 +1,276 @@
+{
+  "users": [
+    {
+      "id": "demo-admin",
+      "name": "Demo Admin",
+      "email": "admin@library.demo",
+      "password": "AdminDemo123",
+      "role": "admin"
+    },
+    {
+      "id": "demo-user",
+      "name": "Demo User",
+      "email": "user@library.demo",
+      "password": "UserDemo123",
+      "role": "user"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "language": "English",
+      "image": "/book-covers/the-alchemist.jpg",
+      "description": "A young shepherd travels in search of treasure and discovers the importance of following his dreams.",
+      "shelfLocation": "A-01",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "loanPeriodDays": 14,
+      "publisher": "HarperCollins",
+      "publishedYear": 1988,
+      "isbn": "9780061122415",
+      "rating": 4.6,
+      "features": [
+        "Adventure",
+        "Personal Growth",
+        "Dreams",
+        "Inspirational"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self-Help",
+      "language": "English",
+      "image": "/book-covers/atomic-habits.jpg",
+      "description": "A practical guide to building good habits through small daily changes.",
+      "shelfLocation": "B-02",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "loanPeriodDays": 14,
+      "publisher": "Avery",
+      "publishedYear": 2018,
+      "isbn": "9780735211292",
+      "rating": 4.8,
+      "features": [
+        "Habit Building",
+        "Productivity",
+        "Self Improvement",
+        "Goal Setting"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Python Crash Course",
+      "author": "Eric Matthes",
+      "category": "Programming",
+      "language": "English",
+      "image": "/book-covers/python-crash-course.jpg",
+      "description": "A beginner-friendly introduction to Python with hands-on projects.",
+      "shelfLocation": "C-01",
+      "totalCopies": 6,
+      "availableCopies": 6,
+      "loanPeriodDays": 21,
+      "publisher": "No Starch Press",
+      "publishedYear": 2023,
+      "isbn": "9781718502703",
+      "rating": 4.7,
+      "features": [
+        "Python Basics",
+        "Object Oriented Programming",
+        "Projects",
+        "Data Visualization"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam and Arun Tiwari",
+      "category": "Autobiography",
+      "language": "English",
+      "image": "/book-covers/wings-of-fire.jpg",
+      "description": "The inspiring life journey of Dr. A. P. J. Abdul Kalam, from his childhood to becoming a leading Indian scientist.",
+      "shelfLocation": "D-03",
+      "totalCopies": 3,
+      "availableCopies": 3,
+      "loanPeriodDays": 14,
+      "publisher": "Universities Press",
+      "publishedYear": 1999,
+      "isbn": "9788173711466",
+      "rating": 4.8,
+      "features": [
+        "Inspiration",
+        "Indian History",
+        "Science",
+        "Leadership"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classic Fiction",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+      "description": "A classic novel about love, wealth, ambition, and the American Dream, set in the glamorous 1920s.",
+      "shelfLocation": "A-02",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "loanPeriodDays": 14,
+      "publisher": "Charles Scribner's Sons",
+      "publishedYear": 1925,
+      "isbn": "9780743273565",
+      "rating": 4.5,
+      "features": [
+        "Classic Literature",
+        "Romance",
+        "American Dream",
+        "Drama"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Programming",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+      "description": "A practical guide to writing clean, readable, and maintainable software code.",
+      "shelfLocation": "C-02",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "loanPeriodDays": 21,
+      "publisher": "Prentice Hall",
+      "publishedYear": 2008,
+      "isbn": "9780132350884",
+      "rating": 4.7,
+      "features": [
+        "Software Engineering",
+        "Clean Coding",
+        "Refactoring",
+        "Best Practices"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Self-Help",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+      "description": "Explains how focused, distraction-free work can improve productivity and professional success.",
+      "shelfLocation": "B-03",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "loanPeriodDays": 14,
+      "publisher": "Grand Central Publishing",
+      "publishedYear": 2016,
+      "isbn": "9781455586691",
+      "rating": 4.6,
+      "features": [
+        "Focus",
+        "Productivity",
+        "Time Management",
+        "Career Growth"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Finance",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+      "description": "Explores how human behavior and emotions influence financial decisions and wealth building.",
+      "shelfLocation": "E-01",
+      "totalCopies": 6,
+      "availableCopies": 6,
+      "loanPeriodDays": 14,
+      "publisher": "Harriman House",
+      "publishedYear": 2020,
+      "isbn": "9780857197689",
+      "rating": 4.8,
+      "features": [
+        "Personal Finance",
+        "Investing",
+        "Money Management",
+        "Financial Psychology"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "category": "Finance",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg",
+      "description": "Introduces financial education and explains the difference between assets, liabilities, and wealth.",
+      "shelfLocation": "E-02",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "loanPeriodDays": 14,
+      "publisher": "Plata Publishing",
+      "publishedYear": 1997,
+      "isbn": "9781612680194",
+      "rating": 4.6,
+      "features": [
+        "Financial Literacy",
+        "Assets",
+        "Investing",
+        "Entrepreneurship"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt and David Thomas",
+      "category": "Programming",
+      "language": "English",
+      "image": "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg",
+      "description": "A guide to becoming a better software developer through practical programming techniques.",
+      "shelfLocation": "C-03",
+      "totalCopies": 3,
+      "availableCopies": 3,
+      "loanPeriodDays": 21,
+      "publisher": "Addison-Wesley",
+      "publishedYear": 1999,
+      "isbn": "9780135957059",
+      "rating": 4.8,
+      "features": [
+        "Software Development",
+        "Debugging",
+        "Code Quality",
+        "Problem Solving"
+      ]
+    },
+    {
+      "title": "Ikigai",
+      "author": "Héctor García and Francesc Miralles",
+      "image": "https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg",
+      "description": "Explores the Japanese concept of finding purpose, happiness and meaning in everyday life.",
+      "id": "9ubkkQxF1F0",
+      "loanPeriodDays": 14,
+      "availableCopies": 5,
+      "category": "Self-Help",
+      "totalCopies": 5,
+      "language": "English"
+    },
+    {
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+      "image": "https://covers.openlibrary.org/b/isbn/9780262046305-L.jpg",
+      "description": "A comprehensive guide to algorithms, data structures, sorting, searching and computational problem solving.",
+      "id": "xnH-HZBrIGs",
+      "loanPeriodDays": 21,
+      "availableCopies": 5,
+      "category": "Programming",
+      "totalCopies": 5,
+      "language": "English"
+    }
+  ],
+  "bookings": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
