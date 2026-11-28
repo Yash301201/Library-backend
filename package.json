@@ -4,13 +4,13 @@
   "private": true,
   "description": "JSON Server demo backend for the Library Management React project",
   "scripts": {
-    "start": "json-server db.json --port 3000",
+    "start": "json-server db.json --host 0.0.0.0",
     "dev": "json-server db.json --port 3000"
   },
   "dependencies": {
     "json-server": "1.0.0-beta.15"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": "24.x"
   }
 }
