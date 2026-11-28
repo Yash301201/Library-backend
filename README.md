@@ -4,7 +4,7 @@ JSON Server demo API for the Library Management React application.
 
 ## Run locally
 
-Install Node.js 22.12 or later, then run:
+Install Node.js 24, then run:
 
 ```powershell
 git clone https://github.com/Yash301201/Library-backend.git
@@ -43,3 +43,9 @@ Book prices have not been invented: this source database has no price fields. Ad
 Shopping carts and demo purchase orders currently use browser localStorage in the frontend. They are separate from library bookings and are not stored by this backend. No real payments are processed.
 
 Keep `db.backup.json`, personal data, environment secrets, and `node_modules` out of Git. The committed `db.json` is a clean starting dataset; review future database changes before committing.
+
+## Render deployment
+
+Use `npm ci` as the build command and `npm start` as the start command. The server reads Render's `PORT` environment variable; locally it defaults to 3000. The start command specifies host `0.0.0.0`. The tracked `public/.gitkeep` preserves the directory required by JSON Server in production mode. Node.js is constrained to 24.x in package.json; remove any conflicting NODE_VERSION override in Render settings.
+
+Database writes on an ephemeral filesystem are not durable across restarts or deployments. This repository is a demo API, not a production authentication or payment service.
